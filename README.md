@@ -1,6 +1,6 @@
 ![デスクトップの道具箱 — auodsgae — Desktop tools for creators](./assets/header.png)
 
-嗨，我是 **auodsgae**。我做的桌面工具讓你不用上傳素材，就能在 Mac 或 Windows 電腦上整理參考圖、製作字幕。
+一些創作者會用的工具，你完全用AI做一些Slop的話用不到。
 
 ## 作品
 
